@@ -415,6 +415,8 @@ in the funding declaration above.
 \section*{Declaration of generative AI and AI-assisted technologies}
 The paper comes out of Math Brain, an ongoing project on the use of AI systems for research mathematics. In October 2026 OpenAI GPT models, running in the Codex command-line tool, proposed the proof of Theorem~\ref{thm:main} in cost time, the return process of Section~\ref{sec:return} and the continuity argument of Section~\ref{sec:continuity}, together with the computer checks of the repository~\cite{code}, and a separate GPT model audited that proof. In November 2026 Claude Opus~5.5 (Anthropic), working in Claude Code, checked every step of the proof and wrote the paper. The author directed the work and is responsible for the content of the paper and for decisions concerning its dissemination.
 
+The results rest on the work of others. The model is due to La and Kabkab~\cite{LK}, and its connectivity threshold to Dabirian and Subramanian~\cite{DS}. The local limit of $G_n$, the Erlang weighted tree, the upper bound $L_1(G_n)\le(\rho(P)+o(1))n$ and the question answered here are due to Moharrami, Subramanian, Liu and Sundaresan~\cite{EWT}. These results are theirs. The new steps are the description of $G_n$ in cost time with its active vertices (Sections~\ref{sec:time} and~\ref{sec:active}), the sprinkling in cost time of Proposition~\ref{prop:lower-t}, the return process on a compact set of types (Section~\ref{sec:return}) and the continuity of the truncated survival probability in Proposition~\ref{prop:cont}, which together give the lower bound in Theorem~\ref{thm:main}.
+
 \section*{Data availability}
 No data were used. The code is available at\\ \url{https://github.com/yspennstate/bilateral-preference-giant-component}.
 
@@ -423,7 +425,7 @@ The paper is part of the Math Brain project, whose public repository is \url{htt
 \begin{thebibliography}{10}
 
 \bibitem{code}
-Y.~Shmalo, Computations for ``The giant component of bilateral preference graphs with random budgets'', \url{https://github.com/yspennstate/bilateral-preference-giant-component}, 2026.
+Y.~Shmalo, Computations for ``The giant component of bilateral preference graphs with random budgets'', source code repository, \url{https://github.com/yspennstate/bilateral-preference-giant-component}, 2026.
 
 \bibitem{AS}
 D.~Aldous and J.~M.~Steele, The objective method: probabilistic combinatorial optimization and local weak convergence, in \emph{Probability on Discrete Structures}, Encyclopaedia Math. Sci., Springer, Berlin, 2004, 1--72.
