@@ -1,5 +1,7 @@
 # The giant component of bilateral preference graphs with random budgets
 
+Zenodo: [doi:10.5281/zenodo.24069944](https://doi.org/10.5281/zenodo.24069944) (all versions).
+
 Yitzchak Shmalo
 
 Place independent continuous costs on the edges of K_n, give each vertex i an independent budget D_i with law P on
