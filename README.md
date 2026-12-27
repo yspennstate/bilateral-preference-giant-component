@@ -1,5 +1,7 @@
 # The giant component of bilateral preference graphs with random budgets
 
+[Paper (PDF)](paper/main.pdf)
+
 Zenodo: [doi:10.5281/zenodo.24069944](https://doi.org/10.5281/zenodo.24069944) (all versions).
 
 Yitzchak Shmalo
